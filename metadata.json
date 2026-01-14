@@ -1,0 +1,20 @@
+
+{
+  "name": "Phone",
+  "short_name": "Phone",
+  "description": "Native-style communication and banking companion.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2322c55e'%3E%3Cpath d='M2.267 0.064l1.159-0.064c1.055-0.053 2.105 0.39 2.805 1.215l1.512 1.782c0.75 0.885 0.789 2.189 0.091 3.116l-1.071 1.428c-0.176 0.235-0.211 0.551-0.091 0.819 0.547 1.222 1.444 2.381 2.505 3.441s2.219 1.958 3.441 2.505c0.268 0.121 0.584 0.086 0.819-0.091l1.428-1.071c0.927-0.698 2.231-0.659 3.116 0.091l1.782 1.512c0.825 0.7 1.268 1.75 1.215 2.805l-0.064 1.159c-0.103 1.874-1.713 3.325-3.59 3.247-4.106-0.171-7.962-1.781-10.932-4.75s-4.579-6.826-4.75-10.932c-0.078-1.877 1.373-3.487 3.247-3.59z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
